@@ -1,4 +1,4 @@
-port os
+import os
 import time
 import smtplib
 import ssl
