@@ -53,7 +53,7 @@ def banner():
 ████▌░░░▀┬┼┼┼┼┼┼┼┬▀░░░▐████ 
 █████▄░░░└┴┴┴┴┴┴
 
-         🍷  ꧁𓆩『Pʀᴏˣboi-astro』𓆪꧂— LORD OF CYBER THREATS 🍷
+         🍷  CYPHERLORD — LORD OF CYBER THREATS 🍷
              ⚔️  Silent. Swift. Fatal. ⚔️
 
          "MERCY IS FOR THE WICK..."
@@ -262,7 +262,7 @@ while True:
     print(f"{Fore.BLUE}{'═'*70}")
     print(f"{Fore.LIGHTBLACK_EX}🍷 {Fore.BLUE}꧁𓆩『Pʀᴏˣboi-astro』𓆪꧂ KNOW PAIN, ACCEPT PAIN & FEEL PAIN🍷")
     print(f"{Fore.RED}{'═'*70}")
-    print(f"{Fore.LIGHTBLACK_EX}💻  Access Level: {Fore.BLIE}ROOT ADMIN     {Fore.LIGHTBLACK_EX}│  Status: {Fore.BLUE}ONLINE ⚡")
+    print(f"{Fore.LIGHTBLACK_EX}💻  Access Level: {Fore.BLUE}ROOT ADMIN     {Fore.LIGHTBLACK_EX}│  Status: {Fore.BLUE}ONLINE ⚡")
     print(f"{Fore.RED}{'─'*70}\n")
 
     print(f"{Fore.GREEN}1️⃣   🍷  PERMANENT BAN        {Fore.LIGHTBLACK_EX}:: Erase target permanently")
@@ -313,4 +313,4 @@ while True:
     else:
         print(f"{Fore.BLUE}❌  Invalid command detected. Try again, Operator.\n")
 
-    time.sleep(1.4) 
+    time.sleep(1.4)
